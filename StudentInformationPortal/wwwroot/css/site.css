@@ -1,0 +1,29 @@
+h1 {
+    color: darkblue;
+}
+
+h2 {
+    color: steelblue;
+}
+
+p {
+    font-size: 18px;
+}
+footer {
+    margin-top: 50px;
+}
+
+body {
+    background-color: #eef3f8; /* light professional blue */
+}
+form {
+    background-color: #f4f6f9;
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    width: 60%;
+}
+
+h1 {
+    color: #003366;
+}
